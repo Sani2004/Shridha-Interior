@@ -1,0 +1,431 @@
+.footer {
+  background-color: #F5F5F5; /* Clean beige color */
+  padding: 40px 20px; /* Reduced from 80px to 40px for shorter footer */
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Main Footer Content */
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Brand Section */
+.footer-brand {
+  margin-bottom: 2rem;
+}
+
+.footer-brand h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #8B4513; /* Brown color for better contrast on beige */
+  transition: transform 0.3s ease;
+}
+
+.footer-brand h3:hover {
+  transform: scale(1.05);
+}
+
+.footer-brand p {
+  color: #666666; /* Darker gray for better readability on beige */
+  margin-bottom: 1.5rem;
+  line-height: 1.625;
+  font-size: 1rem;
+  max-width: 400px;
+}
+
+/* ENHANCED SOCIAL LINKS WITH SVG ICONS */
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  color: #666666;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-icon svg {
+  width: 100%;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+/* Brand-specific hover colors */
+.social-link:nth-child(1):hover {
+  background-color: #1877F2; /* Facebook blue */
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(24, 119, 242, 0.4);
+}
+
+.social-link:nth-child(2):hover {
+  background: linear-gradient(45deg, #E4405F, #C13584, #833AB4); /* Instagram gradient */
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(228, 64, 95, 0.4);
+}
+
+.social-link:nth-child(3):hover {
+  background-color: #0A66C2; /* LinkedIn blue */
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(10, 102, 194, 0.4);
+}
+
+.social-link:nth-child(4):hover {
+  background-color: #25D366; /* WhatsApp green */
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+}
+
+.social-link:active {
+  transform: translateY(-1px);
+}
+
+/* Services Section */
+.footer-services {
+  margin-bottom: 2rem;
+}
+
+.footer-services h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #8B4513; /* Brown for headings */
+}
+
+.footer-services ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-services li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-services a {
+  color: #666666; /* Darker gray for readability */
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: block;
+  padding: 0.25rem 0;
+  border-radius: 4px;
+}
+
+.footer-services a:hover {
+  color: #8B4513; /* Brown hover color */
+  padding-left: 0.5rem;
+  transform: translateX(4px);
+}
+
+/* Contact Section */
+.footer-contact {
+  margin-bottom: 2rem;
+}
+
+.footer-contact h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #8B4513; /* Brown for headings */
+}
+
+.footer-contact-info {
+  color: #666666; /* Darker gray for readability */
+}
+
+.footer-contact-info p {
+  margin-bottom: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-contact-info a {
+  color: #666666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-contact-info a:hover {
+  color: #8B4513;
+  text-decoration: underline;
+}
+
+.footer-contact-info p:hover {
+  color: #333333; /* Dark color on hover */
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  border-top: 1px solid #d4af8c; /* Darker beige for border */
+  padding-top: 2rem;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #888888; /* Medium gray for copyright */
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+/* Logo Styling - FIXED */
+.footer-logo {
+  height: 60px; /* Fixed from 500px to reasonable size */
+  width: auto; /* Let width adjust automatically */
+  margin-bottom: 1rem;
+  margin-left: 0; /* Removed excessive left margin */
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  filter: brightness(0.9); /* Slightly darken for visibility on beige */
+}
+
+.footer-logo:hover {
+  transform: scale(1.05);
+  filter: brightness(0.8);
+}
+
+/* Responsive Design */
+@media (min-width: 640px) {
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  
+  .footer-brand {
+    grid-column: span 2;
+  }
+  
+  .social-link {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .social-icon {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (min-width: 768px) {
+  .footer-content {
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 2rem;
+  }
+  
+  .footer-brand {
+    grid-column: span 1;
+  }
+  
+  .footer-social {
+    gap: 1.5rem;
+  }
+  
+  .footer-brand h3 {
+    font-size: 2.25rem;
+  }
+  
+  /* Responsive logo sizing */
+  .footer-logo {
+    height: 70px;
+  }
+  
+  .social-link {
+    width: 52px;
+    height: 52px;
+  }
+  
+  .social-icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer {
+    padding: 50px 20px; /* Slightly increased for desktop but still reduced */
+  }
+  
+  .footer-content {
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+  }
+  
+  .footer-brand h3 {
+    font-size: 2.5rem;
+  }
+  
+  .footer-brand p {
+    font-size: 1.1rem;
+    max-width: 450px;
+  }
+  
+  .footer-logo {
+    height: 80px;
+  }
+  
+  .social-link {
+    width: 55px;
+    height: 55px;
+  }
+  
+  .social-icon {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (max-width: 479px) {
+  .footer {
+    padding: 30px 15px; /* Reduced mobile padding */
+  }
+  
+  .footer-brand h3 {
+    font-size: 1.75rem;
+  }
+  
+  .footer-social {
+    gap: 0.75rem;
+    justify-content: flex-start;
+  }
+  
+  .social-link {
+    width: 42px;
+    height: 42px;
+  }
+  
+  .social-icon {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .footer-logo {
+    height: 50px;
+  }
+}
+
+/* Animation Classes */
+.fade-in-footer {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hover Effects */
+.footer-services a,
+.footer-contact-info p {
+  position: relative;
+}
+
+.footer-services a:hover {
+  transform: translateX(4px);
+}
+
+/* Additional Styling */
+.footer-section {
+  padding: 1rem 0;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .footer-brand h3:hover,
+  .social-link:hover,
+  .footer-services a:hover,
+  .footer-logo:hover {
+    transform: none;
+  }
+  
+  .fade-in-footer {
+    animation: none;
+  }
+  
+  .footer-logo:hover {
+    filter: brightness(0.9);
+  }
+  
+  .social-link:hover {
+    transform: none;
+  }
+}
+
+/* Focus states for accessibility */
+.social-link:focus {
+  outline: 2px solid #8B4513;
+  outline-offset: 2px;
+}
+
+.footer-services a:focus,
+.footer-contact-info a:focus {
+  outline: 2px solid #8B4513;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Tooltip effect */
+.social-link:hover::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 5px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  animation: tooltipFadeIn 0.3s ease-in-out forwards;
+  z-index: 10;
+}
+
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}

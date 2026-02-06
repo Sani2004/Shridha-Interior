@@ -1,0 +1,255 @@
+/* CSS Variables Definition */
+:root {
+  --primary: #8B0000;     /* Dark Blood Red */
+  --secondary: #DC143C;   /* Crimson Red */
+  --accent: #8b2929;      /* Black text */
+  --light-accent: #f1d3ba; /* White text for dark backgrounds */
+  --border-color: #9f7e5c; /* Different border color */
+}
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  transition: none;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+/* Logo Styles - INCREASED SIZE */
+.navbar-logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo-image {
+  height: 60px;           /* Increased from 50px */
+  width: 700px;
+  max-width: 220px;       /* Added max-width constraint */
+  transition: transform 0.3s ease;
+  object-fit: contain;
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Navigation Link Styles - Always BLACK TEXT */
+.nav-link {
+  font-weight: 500;
+  font-size: 1.125rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  position: relative;
+  padding: 0.5rem 0;
+  color: #000000 !important;
+}
+
+.nav-link:hover {
+  color: var(--primary) !important;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Desktop Navigation */
+.navbar-nav {
+  display: flex;
+  align-items: baseline;
+  margin-left: 2.5rem;
+  gap: 2.5rem;
+}
+
+/* GET QUOTE BUTTON */
+.navbar-cta {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: var(--primary) !important;
+  color: white !important;
+  border: 2px solid var(--border-color) !important;
+}
+
+.navbar-cta:hover {
+  background-color: transparent !important;
+  color: var(--border-color) !important;
+  border: 2px solid var(--border-color) !important;
+  transform: scale(1.05);
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: none;
+  padding: 8px;
+  border-radius: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #000000 !important;
+}
+
+.mobile-menu-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Mobile Navigation Menu */
+.mobile-nav {
+  background-color: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(16px);
+  border-radius: 16px;
+  margin-top: 8px;
+  padding: 24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  border: 1px solid var(--border-color);
+}
+
+.mobile-nav-link {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  color: #000000 !important;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.125rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.mobile-nav-link:hover {
+  color: var(--primary) !important;
+  background-color: rgba(139, 0, 0, 0.1);
+}
+
+.mobile-nav .btn-primary {
+  width: 100%;
+  margin-top: 16px;
+  background-color: var(--primary);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 2px solid var(--border-color) !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mobile-nav .btn-primary:hover {
+  background-color: var(--border-color);
+  border-color: var(--border-color);
+  transform: scale(1.02);
+}
+
+/* UPDATED RESPONSIVE DESIGN - LARGER LOGO SIZES */
+@media (min-width: 768px) {
+  .navbar-content {
+    height: 96px;
+  }
+  
+  .logo-image {
+    height: 65px;          /* Increased from 40px */
+    max-width: 240px;      /* Increased from 160px */
+  }
+  
+  .navbar-nav {
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .logo-image {
+    height: 70px;          /* Increased from 45px */
+    max-width: 260px;      /* Increased from 180px */
+  }
+}
+
+@media (max-width: 767px) {
+  .navbar-content {
+    height: 64px;
+  }
+  
+  .logo-image {
+    height: 40px;          /* Increased from 30px */
+    max-width: 150px;      /* Increased from 120px */
+  }
+  
+  .navbar-nav,
+  .navbar-cta {
+    display: none;
+  }
+  
+  .mobile-menu-btn {
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-image {
+    height: 35px;          /* Increased from 28px */
+    max-width: 130px;      /* Increased from 100px */
+  }
+  
+  .navbar-container {
+    padding: 0 15px;
+  }
+}
+
+/* Accessibility */
+.navbar-logo:focus,
+.nav-link:focus,
+.navbar-cta:focus {
+  outline: 2px solid var(--border-color);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

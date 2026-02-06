@@ -1,0 +1,452 @@
+.services-section {
+  padding: 80px 20px;
+  background-color: white;
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Section */
+.services-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.services-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.services-divider {
+  width: 96px;
+  height: 4px;
+  background-color: var(--secondary);
+  margin: 0 auto 2rem auto;
+  border-radius: 2px;
+}
+
+.services-description {
+  font-size: 1.125rem;
+  color: var(--neutral-600);
+  max-width: 48rem;
+  margin: 0 auto;
+  line-height: 1.625;
+}
+
+/* Main Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 6rem;
+}
+
+/* Service Card */
+.service-card {
+  background-color: white;
+  border-radius: 24px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: all 0.5s ease;
+  position: relative;
+}
+
+.service-card:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  transform: translateY(-10px);
+}
+
+/* Service Card Image/Video Container */
+.service-card-image {
+  position: relative;
+  height: 224px;
+  overflow: hidden;
+}
+
+/* Both Image and Video Styling */
+.service-card-image img,
+.service-card-image video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-card-image img,
+.service-card:hover .service-card-image video {
+  transform: scale(1.1);
+}
+
+/* Video-specific styling */
+.service-card-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-card-video {
+  transform: scale(1.1);
+}
+
+/* Overlay */
+.service-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(107, 91, 71, 0.6) 0%, transparent 100%);
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.service-card:hover .service-card-overlay {
+  background: linear-gradient(to top, rgba(107, 91, 71, 0.7) 0%, transparent 100%);
+}
+
+/* Icon */
+.service-card-icon {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  color: white;
+  z-index: 3;
+}
+
+.service-card-icon span {
+  font-size: 2rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Service Card Content */
+.service-card-content {
+  padding: 2rem;
+}
+
+.service-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 1rem;
+  transition: color 0.3s ease;
+}
+
+.service-card:hover .service-card-title {
+  color: var(--primary);
+}
+
+.service-card-description {
+  color: var(--neutral-600);
+  font-size: 0.875rem;
+  line-height: 1.625;
+  margin-bottom: 1.5rem;
+}
+
+.service-card-button {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.service-card-button:hover {
+  color: var(--accent);
+  transform: scale(1.05);
+}
+
+/* Additional Services Section */
+.additional-services {
+  background-color: var(--cream);
+  border-radius: 24px;
+  padding: 3rem;
+}
+
+.additional-services-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.additional-services-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.additional-services-description {
+  color: var(--neutral-600);
+  max-width: 32rem;
+  margin: 0 auto;
+  font-size: 1.125rem;
+  line-height: 1.625;
+}
+
+/* Additional Services Grid */
+.additional-services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+/* Additional Service Card */
+.additional-service-card {
+  text-align: center;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.additional-service-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transform: scale(1.05);
+}
+
+.additional-service-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.additional-service-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.additional-service-description {
+  color: var(--neutral-600);
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  .additional-services {
+    padding: 4rem;
+  }
+  
+  .additional-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .additional-services-title {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .additional-services-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .services-title {
+    font-size: 4rem;
+  }
+  
+  .services-description {
+    font-size: 1.25rem;
+  }
+  
+  .additional-services-title {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .services-section {
+    padding: 60px 15px;
+  }
+  
+  .services-header {
+    margin-bottom: 3rem;
+  }
+  
+  .services-title {
+    font-size: 2.5rem;
+  }
+  
+  .services-description {
+    font-size: 1rem;
+  }
+  
+  .services-grid {
+    margin-bottom: 4rem;
+    gap: 1.5rem;
+  }
+  
+  .service-card-content {
+    padding: 1.5rem;
+  }
+  
+  .service-card-image {
+    height: 200px;
+  }
+  
+  .additional-services {
+    padding: 2rem;
+  }
+  
+  .additional-services-header {
+    margin-bottom: 2.5rem;
+  }
+  
+  .additional-services-title {
+    font-size: 2rem;
+  }
+  
+  .additional-services-description {
+    font-size: 1rem;
+  }
+  
+  .additional-service-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-title {
+    font-size: 2rem;
+  }
+  
+  .additional-services-title {
+    font-size: 1.75rem;
+  }
+  
+  .services-divider {
+    width: 60px;
+    height: 3px;
+  }
+  
+  .service-card-icon span {
+    font-size: 1.5rem;
+  }
+  
+  .additional-service-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+}
+
+/* Animation Classes */
+.fade-in-up {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.fade-in-cards {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.fade-in-additional {
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.fade-in-scale {
+  animation: fadeInScale 0.5s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Loading States */
+.service-card-image img:not([complete]),
+.service-card-image video:not([canplay]) {
+  background-color: #f3f4f6;
+  background-image: linear-gradient(45deg, #e5e7eb 25%, transparent 25%), 
+                    linear-gradient(-45deg, #e5e7eb 25%, transparent 25%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .service-card:hover,
+  .service-card:hover .service-card-image img,
+  .service-card:hover .service-card-image video,
+  .service-card-button:hover,
+  .additional-service-card:hover {
+    transform: none;
+  }
+  
+  .fade-in-up,
+  .fade-in-cards,
+  .fade-in-additional,
+  .fade-in-scale {
+    animation: none;
+  }
+  
+  .service-card-video {
+    animation-play-state: paused;
+  }
+}
+
+/* Focus Styles for Accessibility */
+.service-card:focus-within,
+.additional-service-card:focus-within {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.service-card-button:focus,
+.service-card-button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Print Styles */
+@media print {
+  .service-card-video {
+    display: none;
+  }
+  
+  .service-card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}
